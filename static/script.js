@@ -376,7 +376,7 @@ function selectWalletDetail(walletKey) {
 }
 
 function updateChart() {
-    const visibleTransactions = getVisibleTransactions();
+    const visibleTransactions = transactions;
     const statsIncomeEl = document.getElementById("stats-total-income");
     const statsExpenseEl = document.getElementById("stats-total-expense");
 
