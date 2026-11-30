@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Expense Tracker</title>
 
-    <link rel="stylesheet" href="/static/style.css?v=3.3">
+    <link rel="stylesheet" href="/static/style.css?v=3.4">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -317,25 +317,15 @@
                         <canvas id="trendChart"></canvas>
                     </div>
                     <h2><i class="fa-solid fa-chart-pie"></i> Spending Stats</h2>
-                    <div class="spending-totals">
-                        <div class="spending-total income">
-                            <i class="fa-solid fa-arrow-trend-up"></i>
-                            <span>Total Income</span>
-                            <strong id="stats-total-income">0 VND</strong>
-                        </div>
-                        <div class="spending-total expense">
-                            <i class="fa-solid fa-arrow-trend-down"></i>
-                            <span>Total Expense</span>
-                            <strong id="stats-total-expense">0 VND</strong>
-                        </div>
-                    </div>
                     <div class="chart-grid">
                         <div class="chart-panel">
                             <h3><i class="fa-solid fa-sack-dollar"></i> Income</h3>
+                            <p class="chart-total income" id="stats-total-income">Total Income: 0 VND</p>
                             <canvas id="incomeChart"></canvas>
                         </div>
                         <div class="chart-panel">
                             <h3><i class="fa-solid fa-credit-card"></i> Expense</h3>
+                            <p class="chart-total expense" id="stats-total-expense">Total Expense: 0 VND</p>
                             <canvas id="expenseChart"></canvas>
                         </div>
                     </div>
@@ -815,7 +805,7 @@
         </div>
     </div>
 
-    <script src="/static/script.js?v=3.4"></script>
+    <script src="/static/script.js?v=3.5"></script>
 
 </body>
 

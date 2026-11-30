@@ -1050,9 +1050,16 @@ tbody tr:hover {
 }
 
 .chart-panel h3 {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     font-size: 16px;
     color: var(--sakura-plum-soft);
+}
+
+.chart-panel .chart-total {
+    margin: 0 0 10px;
+    color: var(--sakura-plum-soft);
+    font-size: 14px;
+    font-weight: 700;
 }
 
 #expenseChart,

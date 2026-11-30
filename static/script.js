@@ -376,7 +376,7 @@ function selectWalletDetail(walletKey) {
 }
 
 function updateChart() {
-    const visibleTransactions = transactions;
+    const visibleTransactions = getVisibleTransactions();
     const statsIncomeEl = document.getElementById("stats-total-income");
     const statsExpenseEl = document.getElementById("stats-total-expense");
 
@@ -387,8 +387,8 @@ function updateChart() {
         .filter(transaction => transaction.type === "Expense")
         .reduce((sum, transaction) => sum + Number(transaction.amount), 0);
 
-    if (statsIncomeEl) statsIncomeEl.textContent = formatMoney(totalIncome);
-    if (statsExpenseEl) statsExpenseEl.textContent = formatMoney(totalExpense);
+    if (statsIncomeEl) statsIncomeEl.textContent = `Total Income: ${formatMoney(totalIncome)}`;
+    if (statsExpenseEl) statsExpenseEl.textContent = `Total Expense: ${formatMoney(totalExpense)}`;
 
     const incomeByCategory = visibleTransactions
         .filter(transaction => transaction.type === "Income")
