@@ -39,7 +39,7 @@ Base = declarative_base()
 SHARED_CATEGORY_DEFINITIONS = (
     ("Lương Ameno", "income"),
     ("Lương Winggo", "income"),
-    ("Thu nhập khác", "income"),
+    ("Phát sinh", "income"),
     ("Other", "income"),
     ("Đổ xăng", "expense"),
     ("Ăn ngoài", "expense"),
