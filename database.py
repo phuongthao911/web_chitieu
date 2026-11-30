@@ -20,7 +20,13 @@ if DATABASE_URL.startswith("postgres://"):
 
 IS_SQLITE = DATABASE_URL.startswith("sqlite")
 
-connect_args = {"check_same_thread": False} if IS_SQLITE else {}
+if IS_SQLITE:
+    connect_args = {"check_same_thread": False}
+else:
+    # Disable psycopg 3 automatic prepared statements. Transaction-pooling
+    # PostgreSQL proxies (such as hosted database poolers) can reuse server
+    # connections and collide on psycopg's per-connection prepared statement names.
+    connect_args = {"prepare_threshold": None}
 
 engine = create_engine(
     DATABASE_URL,
