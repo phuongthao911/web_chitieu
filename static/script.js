@@ -387,8 +387,8 @@ function updateChart() {
         .filter(transaction => transaction.type === "Expense")
         .reduce((sum, transaction) => sum + Number(transaction.amount), 0);
 
-    if (statsIncomeEl) statsIncomeEl.textContent = `Total Income: ${formatMoney(totalIncome)}`;
-    if (statsExpenseEl) statsExpenseEl.textContent = `Total Expense: ${formatMoney(totalExpense)}`;
+    if (statsIncomeEl) statsIncomeEl.textContent = formatMoney(totalIncome);
+    if (statsExpenseEl) statsExpenseEl.textContent = formatMoney(totalExpense);
 
     const incomeByCategory = visibleTransactions
         .filter(transaction => transaction.type === "Income")

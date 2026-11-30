@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Expense Tracker</title>
 
-    <link rel="stylesheet" href="/static/style.css?v=3.4">
+    <link rel="stylesheet" href="/static/style.css?v=3.5">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -319,13 +319,17 @@
                     <h2><i class="fa-solid fa-chart-pie"></i> Spending Stats</h2>
                     <div class="chart-grid">
                         <div class="chart-panel">
-                            <h3><i class="fa-solid fa-sack-dollar"></i> Income</h3>
-                            <p class="chart-total income" id="stats-total-income">Total Income: 0 VND</p>
+                            <h3 class="chart-panel-heading">
+                                <span><i class="fa-solid fa-sack-dollar"></i> Income</span>
+                                <span class="chart-total income" id="stats-total-income">0 VND</span>
+                            </h3>
                             <canvas id="incomeChart"></canvas>
                         </div>
                         <div class="chart-panel">
-                            <h3><i class="fa-solid fa-credit-card"></i> Expense</h3>
-                            <p class="chart-total expense" id="stats-total-expense">Total Expense: 0 VND</p>
+                            <h3 class="chart-panel-heading">
+                                <span><i class="fa-solid fa-credit-card"></i> Expense</span>
+                                <span class="chart-total expense" id="stats-total-expense">0 VND</span>
+                            </h3>
                             <canvas id="expenseChart"></canvas>
                         </div>
                     </div>
